@@ -179,6 +179,47 @@ Values (1,“Nova Santa Rita”,92480000,”Berto Cirio”,”Livino Antonio”,
 
 Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)
 
-Values (2,“Nova Santa Rita”,92480000,”Berto Cirio”,”Livino Antonio”,123,”não tem” 1)
+Values (2,“Nova Santa Rita”,92459000,”Boqueirão do Caju”,”Liberdade”,122,”setor b” 2)
+
+Insert into servico (tipo,preco,cod_servico)
+
+Values (“Banho”,20,1)
+
+Insert into servico (tipo,preco,cod_servico)
+
+Values ("Tosa",25,2)
+
+Insert into cliente (cod_pessoa,cod_cliente)
+
+Values (1,2)
+
+Insert into cliente (cod_pessoa,cod_cliente)
+
+Values (1,1)
+
+Insert into funcionario (cod_funcionario,cod_pessoa)
+
+Values (2,2)
+
+Insert into funcionario (cod_funcionario,cod_pessoa)
+
+Values (2,1)
+
+Insert into veterinario (cod_veterinario,universidade,cod_funcionario)
+
+Values (1,"Ulbra",2)
+
+Insert into veterinario (cod_veterinario,universidade,cod_funcionario)
+
+Values (2,"Universidade Ritter dos Reis",1)
+
+
+
+
+
+
+
+
+
 
 
