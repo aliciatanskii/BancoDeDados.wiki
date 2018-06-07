@@ -165,25 +165,25 @@ constraint fk_codFuncionario foreign key(cod_funcionario) references Funcionario
 
 `Values('Magali','felino',3,'vira-lata','em dia','pequeno','mesclada', 2);`
 
-Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
+`Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)`
 
-Values ('Alícia Tanski',11111111111,444444, 19, 999999,1);
+`Values ('Alícia Tanski',11111111111,444444, 19, 999999,1);`
 
-Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
+`Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)`
 
-Values ('Thiago Goulart',22222222,4454444, 19, 699999,2);
+`Values ('Thiago Goulart',22222222,4454444, 19, 699999,2);`
 
-Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)
+`Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)`
 
-Values (1,'Nova Santa Rita',92480000,'Berto Cirio','Livino Antonio',123,'não tem',1)
+`Values (1,'Nova Santa Rita',92480000,'Berto Cirio','Livino Antonio',123,'não tem',1)`
 
-Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)
+`Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)`
 
-Values (2,'Nova Santa Rita',92459000,'Boqueirão do Caju','Liberdade',122,'setor b',2)
+`Values (2,'Nova Santa Rita',92459000,'Boqueirão do Caju','Liberdade',122,'setor b',2)`
 
-Insert into servico (tipo,preco,cod_servico)
+`Insert into servico (tipo,preco,cod_servico)`
 
-Values ('Banho',20,1)
+`Values ('Banho',20,1)`
 
 Insert into servico (tipo,preco,cod_servico)
 
