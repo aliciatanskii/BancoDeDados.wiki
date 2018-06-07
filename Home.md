@@ -163,7 +163,7 @@ constraint fk_codFuncionario foreign key(cod_funcionario) references Funcionario
 
 `Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)`
 
-`Values('Magali',3,'felino','vira-lata','em dia','pequeno','mesclada', 2);`
+`Values('Magali','felino',3,'vira-lata','em dia','pequeno','mesclada', 2);`
 
 Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
 
