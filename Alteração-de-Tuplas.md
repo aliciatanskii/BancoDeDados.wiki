@@ -1,1 +1,1 @@
-d
+alter table 
