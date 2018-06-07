@@ -1,4 +1,4 @@
-Comandos de inserção de pelo menos 2 tuplas em cada tabela criada.
+# Comandos de inserção de pelo menos 2 tuplas em cada tabela criada.
 Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)
 
 Values('Luna','canina',2,'vira-lata','em dia','médio','caramelo', 1);
