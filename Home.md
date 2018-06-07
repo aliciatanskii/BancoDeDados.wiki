@@ -167,27 +167,27 @@ constraint fk_codFuncionario foreign key(cod_funcionario) references Funcionario
 
 Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
 
-Values (“Alícia Tanski”,11111111111,444444, 19, 999999,1);
+Values ('Alícia Tanski',11111111111,444444, 19, 999999,1);
 
 Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
 
-Values (“Thiago Goulart”,22222222,4454444, 19, 699999,2);
+Values ('Thiago Goulart',22222222,4454444, 19, 699999,2);
 
 Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)
 
-Values (1,“Nova Santa Rita”,92480000,”Berto Cirio”,”Livino Antonio”,123,”não tem” 1)
+Values (1,'Nova Santa Rita',92480000,'Berto Cirio','Livino Antonio',123,'não tem',1)
 
 Insert into endereco (cod_pessoa,cidade,CEP,bairro,rua,numero,complemento,cod_endereco)
 
-Values (2,“Nova Santa Rita”,92459000,”Boqueirão do Caju”,”Liberdade”,122,”setor b” 2)
+Values (2,'Nova Santa Rita',92459000,'Boqueirão do Caju','Liberdade',122,'setor b',2)
 
 Insert into servico (tipo,preco,cod_servico)
 
-Values (“Banho”,20,1)
+Values ('Banho',20,1)
 
 Insert into servico (tipo,preco,cod_servico)
 
-Values ("Tosa",25,2)
+Values ('Tosa',25,2)
 
 Insert into cliente (cod_pessoa,cod_cliente)
 
@@ -207,21 +207,8 @@ Values (2,1)
 
 Insert into veterinario (cod_veterinario,universidade,cod_funcionario)
 
-Values (1,"Ulbra",2)
+Values (1,'Ulbra',2)
 
 Insert into veterinario (cod_veterinario,universidade,cod_funcionario)
 
-Values (2,"Universidade Ritter dos Reis",1)
-
-
-
-
-
-
-
-
-
-
-
-
-
+Values (2,'Universidade Ritter dos Reis',1)
