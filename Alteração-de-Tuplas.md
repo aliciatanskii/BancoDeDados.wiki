@@ -1,5 +1,15 @@
-1.	Altere o tamanho do complemento no endereço para 100.
-2.	Altere o tipo da variável preco de number para number(10,2).
+1.	Altere o tamanho do complemento do endereço para 100.
+            ALTER TABLE endereco 
+            MODIFY (complemento VARCHAR2(100)) 
+
+2.	Altere o tipo da variável preço em serviços de number para number(10,2).
+           ALTER TABLE servico 
+           MODIFY (preco number2(10.2)) 
+
+
+
+
+
 
 
 
