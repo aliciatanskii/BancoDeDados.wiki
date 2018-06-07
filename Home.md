@@ -157,13 +157,13 @@ constraint fk_codFuncionario foreign key(cod_funcionario) references Funcionario
 
 # Comandos de inserção de pelo menos 2 tuplas em cada tabela criada.
 
-Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)
+`Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)`
 
-Values('Luna','canina',2,'vira-lata','em dia','médio','caramelo', 1);
+`Values('Luna','canina',2,'vira-lata','em dia','médio','caramelo', 1);`
 
-Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)
+`Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)`
 
-Values('Magali',3,'felino','vira-lata','em dia','pequeno','mesclada', 2);
+`Values('Magali',3,'felino','vira-lata','em dia','pequeno','mesclada', 2);`
 
 Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
 
