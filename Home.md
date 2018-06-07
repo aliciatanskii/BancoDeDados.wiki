@@ -159,11 +159,11 @@ constraint fk_codFuncionario foreign key(cod_funcionario) references Funcionario
 
 Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)
 
-Values(“Luna”,”canina”,”vira-lata”,”em dia”,”caramelo”, 1);
+Values('Luna','canina',2,'vira-lata','em dia','médio','caramelo', 1);
 
 Insert into animal (nome,especie,idade,raca,vacinacao,porte,cor,cod_animal)
 
-Values(“Magali”,”felino”,”vira-lata”,”em dia”,”mesclada”, 2);
+Values('Magali',3,'felino','vira-lata','em dia','pequeno','mesclada', 2);
 
 Insert into pessoa (nome,CPF,RG,idade,telefone,cod_pessoa)
 
