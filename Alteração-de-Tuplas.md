@@ -4,9 +4,7 @@
 
             MODIFY (complemento VARCHAR2(100)) 
 
-2.	Altere o tipo da variável preço em serviços de number para number(10,2).
-           ALTER TABLE servico 
-           MODIFY (preco number2(10.2)) 
+2.	Exclua a coluna idade na tabela pessoa e adicione a coluna data_nasc.
 
 ALTER TABLE pessoa 
 DROP COLUMN idade  
