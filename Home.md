@@ -199,7 +199,7 @@ Values (1,1)
 
 Insert into funcionario (cod_funcionario,cod_pessoa)
 
-Values (2,2)
+Values (1,2)
 
 Insert into funcionario (cod_funcionario,cod_pessoa)
 
